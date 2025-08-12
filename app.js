@@ -41,16 +41,8 @@
 // var num2 = 3
 // var newNum = num1 + num2
 
-// var nextNum = num1 - num2
+// document.writeln("Sum of " +num1 + " and " + num2 + " is " + newNum + ". <br>")
 
-// var mulNum = num1 * num2
-
-// var modNum = num1 % num2
-
-// document.writeln("Sum of " + num1 + " and " + num2 + " is " + newNum + ". <br>")
-// document.writeln("Difference of " + num1 + " and " + num2 + " is " + nextNum + ". <br>")
-// document.writeln("Product of " + num1 + " and " + num2 + " is " + mulNum+ ". <br>")
-// document.writeln("Modulus of " + num1 + " and " + num2 + " is " + modNum+ ". <br>")
 
 // Question 3
 
@@ -58,7 +50,7 @@
 //document.writeln("Value after variable declaration is: " + num + ". <br>")
 
 //num = 8
-//document.writeln("Initial value: " + num + ". <br>")
+document.writeln("Initial value: " + num + ". <br>")
 
 //inNum = ++num
 //document.writeln("Value after increament is: " + inNum + ". <br>")
@@ -268,25 +260,26 @@
 
 // Question 5
 
-var sub1 = prompt("Enter first subject name:");
-var sub2 = prompt("Enter second subject name:");
-var sub3 = prompt("Enter third subject name:");
+// var sub1 = prompt("Enter first subject name:");
+// var sub2 = prompt("Enter second subject name:");
+// var sub3 = prompt("Enter third subject name:");
 
-const totalMarks = 100
+// const totalMarks = 100
 
-let marks1 = Number(prompt("Enter obtained marks for " + sub1 + ":"))
-let marks2 = Number(prompt("Enter obtained marks for " + sub2 + ":"))
-let marks3 = Number(prompt("Enter obtained marks for " + sub3 + ":"))
+// let marks1 = +prompt("Enter obtained marks for " + sub1 + ":")
+// let marks2 = +prompt("Enter obtained marks for " + sub2 + ":")
+// let marks3 = +prompt("Enter obtained marks for " + sub3 + ":")
 
-const totalObtained = marks1 + marks2 + marks3;
-const percentage = (totalObtained / (totalMarks * 3)) * 100;
+// const totalObtained = marks1 + marks2 + marks3;
+// const percentage = (totalObtained / (totalMarks * 3)) * 100;
 
-document.writeln("<table border='1' cellspacing='0' cellpadding='5'>");
-document.writeln("<tr><th>Subject</th><th>Total Marks</th><th>Obtained Marks</th></tr>");
-document.writeln("<tr><td>" + sub1 + "</td><td>" + totalMarks + "</td><td>" + marks1 + "</td></tr>");
-document.writeln("<tr><td>" + sub2 + "</td><td>" + totalMarks + "</td><td>" + marks2 + "</td></tr>");
-document.writeln("<tr><td>" + sub3 + "</td><td>" + totalMarks + "</td><td>" + marks3 + "</td></tr>");
-document.writeln("<tr><th>Total</th><th>" + (totalMarks * 3) + "</th><th>" + totalObtained + "</th></tr>");
-document.writeln("<tr><th colspan='2'>Percentage</th><th>" + percentage.toFixed(2) + "%</th></tr>");
-document.writeln("</table>");
+// document.writeln("<table border='1' cellspacing='0' cellpadding='5'>");
+// document.writeln("<tr><th>Subject</th><th>Total Marks</th><th>Obtained Marks</th></tr>");
+// document.writeln("<tr><td>" + sub1 + "</td><td>" + totalMarks + "</td><td>" + marks1 + "</td></tr>");
+// document.writeln("<tr><td>" + sub2 + "</td><td>" + totalMarks + "</td><td>" + marks2 + "</td></tr>");
+// document.writeln("<tr><td>" + sub3 + "</td><td>" + totalMarks + "</td><td>" + marks3 + "</td></tr>");
+// document.writeln("<tr><th>Total</th><th>" + (totalMarks * 3) + "</th><th>" + totalObtained + "</th></tr>");
+// document.writeln("<tr><th colspan='2'>Percentage</th><th>" + percentage.toFixed(2) + "%</th></tr>");
+// document.writeln("</table>");
+
 
